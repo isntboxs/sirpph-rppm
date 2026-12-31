@@ -1,0 +1,22 @@
+{
+  "name": "SIPENAQI",
+  "short_name": "SIPENAQI",
+  "description": "Sistem Perencanaan Qurani Integratif PAUDQu AL-AULIA",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#152b1f",
+  "theme_color": "#152b1f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.jpeg",
+      "type": "image/jpeg",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/logo.jpeg",
+      "type": "image/jpeg",
+      "sizes": "512x512"
+    }
+  ]
+}

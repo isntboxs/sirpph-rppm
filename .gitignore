@@ -9,6 +9,16 @@
 .env
 .env.backup
 .env.production
+api/.env
+api/node_modules
+api/dist
+api/uploads
+api/tmp
+web/.env
+mobile/node_modules
+mobile/.expo
+mobile/dist
+mobile/web-build
 .phpactor.json
 .phpunit.result.cache
 Homestead.json

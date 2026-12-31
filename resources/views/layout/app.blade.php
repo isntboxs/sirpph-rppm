@@ -60,8 +60,6 @@
         </main>
     </div>
 
-    {{-- @include('layout.modals') --}}
-
     <div id="toast"></div>
 
     <script>
@@ -124,8 +122,6 @@
                 $.get('{{ route('badge.update') }}')
                     .done(function(data) {
                         window.updateBadgeCount('bdg-cnt-validasi-rppm', data.rppm_count);
-                        window.updateBadgeCount('bdg-cnt-validasi-rpph', data.rpph_count);
-                        window.updateBadgeCount('bdg-cnt-validasi-kegiatan', data.kegiatan_count);
                     });
             };
 

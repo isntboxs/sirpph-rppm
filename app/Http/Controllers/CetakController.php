@@ -2,11 +2,8 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\DataSekolah;
 use Illuminate\Support\Facades\Auth;
 use App\Models\Rppm;
-use App\Models\Rpph;
-use App\Models\User;
 use Barryvdh\DomPDF\Facade\Pdf;
 
 class CetakController extends Controller

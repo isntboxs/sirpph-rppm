@@ -295,7 +295,6 @@
                     if (user.role === 'guru') {
                         $('#kelas').val(user.kelas_id);
                         $('#kelas').closest('.fr').show();
-                        $('#siswa_dipantau').closest('.fr').hide();
                     }
                     
                     $('#btn-save').data('id', user.id);

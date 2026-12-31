@@ -5,7 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
-use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\HasOne;
 
 class Rppm extends Model
 {
@@ -49,17 +49,7 @@ class Rppm extends Model
         return $this->belongsTo(SubTema::class, 'sub_tema_id');
     }
 
-    public function rppmKegiatans(): HasMany
-    {
-        return $this->hasMany(RppmKegiatan::class, 'rppm_id')->orderBy('hari')->orderBy('urutan');
-    }
-
-    public function rpphs(): HasMany
-    {
-        return $this->hasMany(Rpph::class, 'rppm_id');
-    }
-
-    public function laporanRpp()
+    public function laporanRpp(): HasOne
     {
         return $this->hasOne(LaporanRpp::class, 'rppm_id');
     }

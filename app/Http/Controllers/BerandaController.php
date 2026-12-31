@@ -4,13 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Http\Controllers\Controller;
 use App\Models\DataSekolah;
-use App\Models\Kegiatan;
-use App\Models\KomentarPortofolio;
-use App\Models\Portofolio;
-use App\Models\Rpph;
 use App\Models\Rppm;
-use App\Models\RppmKegiatan;
-use App\Models\Siswa;
 use App\Models\TahunAjaran;
 use App\Models\User;
 use Illuminate\Support\Facades\Auth;

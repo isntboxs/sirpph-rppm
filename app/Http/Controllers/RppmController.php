@@ -9,12 +9,8 @@ use Illuminate\Support\Facades\Validator;
 use Barryvdh\DomPDF\Facade\Pdf;
 use Illuminate\Support\Facades\DB;
 use App\Models\Rppm;
-use App\Models\RppmKegiatan;
-use App\Models\Rpph;
-use App\Models\Kegiatan;
 use App\Models\Tema;
 use App\Models\TahunAjaran;
-use App\Models\AspekPerkembangan;
 use App\Models\User;
 use App\Notifications\RppmDiajukan;
 

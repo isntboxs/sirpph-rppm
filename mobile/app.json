@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "SIPENAQI",
+    "slug": "sipenaqi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "sipenaqi",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "id.sipenaqi.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1e3d2b",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sharing",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SIPENAQI membutuhkan akses foto untuk laporan kegiatan."
+        }
+      ]
+    ]
+  }
+}

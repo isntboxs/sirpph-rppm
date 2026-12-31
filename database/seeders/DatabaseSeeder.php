@@ -6,7 +6,6 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
 use App\Models\User;
 use App\Models\Kelas;
-use App\Models\Siswa;
 
 class DatabaseSeeder extends Seeder
 {
@@ -61,62 +60,15 @@ class DatabaseSeeder extends Seeder
             'guru_id' => $guruA->id,
         ]);
 
-        $kelasB = Kelas::create([
+        Kelas::create([
             'name'    => 'Kelas B',
             'guru_id' => $guruB->id,
-        ]);
-
-
-
-        Siswa::create([
-            'kelas_id'      => $kelasA->id,
-            'name'          => 'Zaid Al-Fatih',
-            'tanggal_lahir' => '2019-03-15',
-            'jenis_kelamin' => 'L',
-        ]);
-
-        Siswa::create([
-            'kelas_id'      => $kelasA->id,
-            'name'          => 'Aisyah Nur Fadilah',
-            'tanggal_lahir' => '2019-07-22',
-            'jenis_kelamin' => 'P',
-        ]);
-
-        Siswa::create([
-            'kelas_id'      => $kelasB->id,
-            'name'          => 'Umar Hakim',
-            'tanggal_lahir' => '2019-01-08',
-            'jenis_kelamin' => 'L',
-        ]);
-
-        Siswa::create([
-            'kelas_id'      => $kelasB->id,
-            'name'          => 'Fatimah Az-Zahra',
-            'tanggal_lahir' => '2019-05-30',
-            'jenis_kelamin' => 'P',
-        ]);
-
-        Siswa::create([
-            'kelas_id'      => $kelasA->id,
-            'name'          => 'Ibrahim Khalil',
-            'tanggal_lahir' => '2018-11-14',
-            'jenis_kelamin' => 'L',
-        ]);
-
-        Siswa::create([
-            'kelas_id'      => $kelasA->id,
-            'name'          => 'Khadijah Rahmah',
-            'tanggal_lahir' => '2019-07-22',
-            'jenis_kelamin' => 'P',
         ]);
 
         $this->call([
             DataSekolahSeeder::class,
             TahunAjaranSeeder::class,
-            BentukKegiatanSeeder::class,
-            AlatBahanSeeder::class,
             TemaSeeder::class,
-            AspekPerkembanganSeeder::class,
         ]);
     }
 }
