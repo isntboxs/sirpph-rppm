@@ -42,6 +42,8 @@ export async function buildApp() {
     user: env.dbUser,
     password: env.dbPassword,
     database: env.dbName,
+    // Local Docker MySQL 8 needs this after a restart; the DB is bound to this PC.
+    allowPublicKeyRetrieval: true,
   });
   await app.register(multipart, {
     limits: { fileSize: 5 * 1024 * 1024, files: 20 },
